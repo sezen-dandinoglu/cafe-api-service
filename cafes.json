@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "name": "Start Coffee",
+        "location": "Istanbul",
+        "has_wifi": true,
+        "coffee_price": 80
+    },
+    {
+        "id": 2,
+        "name": "Brew Lab",
+        "location": "Ankara",
+        "has_wifi": false,
+        "coffee_price": 40
+    },
+    {
+        "id": 3,
+        "name": "Cafe Sezen",
+        "location": "Copenhagen",
+        "has_wifi": true,
+        "coffee_price": 1500
+    },
+    {
+        "id": 4,
+        "name": "Cafe Nordics",
+        "location": "Copenhagen",
+        "has_wifi": true,
+        "coffee_price": 900
+    },
+    {
+        "id": 5,
+        "name": "Coffee Bool",
+        "location": "Stockholm",
+        "has_wifi": true,
+        "coffee_price": 125
+    },
+    {
+        "id": 6,
+        "name": "Coffee Gypsy",
+        "location": "Prauge",
+        "has_wifi": true,
+        "coffee_price": 45
+    }
+]
