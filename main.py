@@ -74,10 +74,6 @@ def update_cafe(cafe_id: int, updated_cafe: CafeUpdate):
                               **updated_cafe.model_dump()
                               }
               write_json_file(cafes)
-              print(updated_cafe)
-              print(updated_cafe.model_dump())
-              print(type(updated_cafe))
-              print(type(updated_cafe.model_dump()))
               
               return {"message": "Cafe updated successfully"}
     return {"error": "Cafe not found"}
